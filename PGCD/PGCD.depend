@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1761601948 source:c:\users\pc gold\documents\project1\project1\pgcd\main.c
+	<stdio.h>
+	<stdlib.h>
+
